@@ -40,4 +40,4 @@ Yes, with the same configuration: one works and the other waits as a standby.
 Stop PetrelMesh, drop its triggers (they begin with `REPL_`), and then its tables and the sequences `REPL_CAPTURE_SEQ` and `REPL_CONFLICT_SEQ`. Your tables are not altered.
 
 **Which languages does it speak?**
-The web panel, English and Spanish. The command line, only Spanish for now.
+The web panel, English and Spanish. The names of the commands are in English, but they answer in Spanish for now. Configuration errors and the log are in English.
