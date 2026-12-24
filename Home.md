@@ -2,7 +2,7 @@
 
 Multi-master replication for **Firebird 3, 4 and 5**: several databases, all of them receiving edits, all of them ending up with the same rows.
 
-> PetrelMesh 0.9.0 is a **beta**. Try it with copies of your databases. [How to help testing](Testing-the-beta)
+> PetrelMesh 0.9.1 is a **beta**. Try it with copies of your databases. [How to help testing](Testing-the-beta)
 
 ## Start here
 
